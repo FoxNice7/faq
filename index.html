@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | FAQ accordion</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,900;1,900&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <main>
+    <div class="background-image"></div>
+    <div class="background">
+
+      <div class="container">
+
+        <div class="star-icon">
+          <figure>
+            <img src="/assets/images/icon-star.svg" alt="star icon">
+            <figcaption>
+              <h1>FAQs</h1>
+            </figcaption>
+          </figure>
+        </div>
+
+        <section class="faq">
+
+          <div class="faq-question" onclick="dropdown(1)">
+            What is Frontend Mentor, and how will it help me?
+            <figure>
+              <img src="/assets/images/icon-plus.svg" alt="plus icon" class="plus" id="plus1">
+            </figure>
+          </div>
+          <div class="faq-answer hidden" id="dropdown1">
+            Frontend Mentor offers realistic coding challenges to help developers improve
+            their
+            frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for
+            all levels and ideal for portfolio building.
+          </div>
+
+          <div class="faq-question" onclick="dropdown(2)">
+            Is Frontend Mentor free?
+            <figure>
+              <img src="/assets/images/icon-plus.svg" alt="plus icon" class="plus" id="plus2">
+            </figure>
+          </div>
+          <div class="faq-answer hidden" id="dropdown2">Yes, Frontend Mentor offers both free and premium
+            coding challenges, with the
+            free
+            option providing access to a range of projects suitable for all skill levels.
+          </div>
+
+          <div class="faq-question" onclick="dropdown(3)">
+            Can I use Frontend Mentor projects in my portfolio?
+            <figure>
+              <img src="/assets/images/icon-plus.svg" alt="plus icon" class="plus" id="plus3">
+            </figure>
+          </div>
+          <div class="faq-answer hidden" id="dropdown3"> Yes, you can use projects completed on Frontend
+            Mentor in your portfolio. It's
+            an excellent
+            way to showcase your skills to potential employers!
+          </div>
+
+          <div class="faq-question" onclick="dropdown(4)">
+            How can I get help if I'm stuck on a Frontend Mentor challenge?
+            <figure>
+              <img src="/assets/images/icon-plus.svg" alt="plus icon" class="plus" id="plus4">
+            </figure>
+          </div>
+          <div class="faq-answer hidden" id="dropdown4"> The best place to get help is inside Frontend
+            Mentor's Discord community.
+            There's a help
+            channel where you can ask questions and seek support from other community members.
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+  </footer>
+
+  <script>
+    function dropdown(number) {
+
+      let allAnswers = document.querySelectorAll(".faq-answer");
+      let allIcons = document.querySelectorAll(".plus");
+
+      let currentAnswer = document.getElementById("dropdown" + number);
+      let currentIcon = document.getElementById("plus" + number);
+
+      
+      allAnswers.forEach(answer => {
+        answer.classList.remove("active");
+      });
+
+      allIcons.forEach(icon => {
+        icon.src = "assets/images/icon-plus.svg";
+      });
+
+      
+      currentAnswer.classList.add("active");
+      currentIcon.src = "assets/images/icon-minus.svg";
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </script>
+
+</body>
+
+</html>

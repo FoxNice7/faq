@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: grid;
+    grid-template-rows: 40% 60%;
+    height: 100vh;
+}
+
+.background {
+    display: flex;
+    justify-content: center;
+    background-color: rgba(249, 238, 255);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 35rem;
+    height: 30rem;
+    background-color: rgba(255, 255, 255);
+    padding: 2rem;
+    position: relative;
+    bottom: 30%;
+    border-radius: 1rem;
+    gap: 1rem;
+
+}
+
+.background-image {
+    background-image: url('/assets/images/background-pattern-desktop.svg');
+}
+
+.star-icon>figure {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 1.5rem;
+}
+
+
+.faq {
+    display: flex;
+    flex-direction: column;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Overpass", sans-serif;
+    font-weight: 900;
+}
+
+.faq-question:hover {
+    cursor: pointer;
+    color: rgba(187, 123, 209);
+}
+
+.faq-answer {
+    display: none;
+}
+
+
+.faq-answer.active {
+    display: flex;
+}
+
+@media screen and (max-width: 620px) {
+    .background-image {
+        background-image: url('/assets/images/background-pattern-mobile.svg');
+    }
+
+    .container{
+        width: 20rem;
+        height: 30rem;
+    }
+}
